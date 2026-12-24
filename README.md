@@ -8,9 +8,9 @@
 <a href="https://www.linkedin.com/in/theamrit05/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:theamrit05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-### Computer Science & Engineering Student · Developer · AI Enthusiast
+### CSE Student | Java & DSA | Software Development | AI & Automation
 
-*Learning continuously. Building practical solutions. Growing one project at a time.*
+*Problem Solver · Web Developer · Building Real-World Projects · Open-Source Enthusiast · Lifelong Learner*
 
 </div>
 
@@ -20,13 +20,16 @@
 
 Hey! I'm **Amrit Sharma**, a B.Tech Computer Science & Engineering student at **Ambalika Institute of Management and Technology**, affiliated with AKTU.
 
-I enjoy turning ideas into useful software. I work on web applications, automation workflows, and AI-powered projects while strengthening my programming and problem-solving fundamentals.
+I enjoy turning ideas into practical software and continuously improving my skills through hands-on projects. My interests include software development, problem-solving, web technologies, AI-powered applications, and workflow automation.
 
 - 🎓 **Education:** B.Tech, Computer Science & Engineering · 2025–2029
-- 📍 **Based in:** India
-- 🌱 **Currently learning:** Java, Data Structures & Algorithms
-- 🔭 **Exploring:** Backend development, AI integration, automation, and web technologies
-- 🤝 **Interested in:** Open-source learning, meaningful collaborations, and internship opportunities
+- 💻 **Core interests:** Java, Data Structures & Algorithms, and Software Engineering
+- 🌐 **Building with:** HTML, CSS, JavaScript, and backend technologies
+- 🤖 **Exploring:** AI integration, intelligent systems, and automation
+- 🧠 **Focused on:** Problem-solving, clean code, and strengthening computer science fundamentals
+- 🚀 **Goal:** Turn creative ideas into useful, real-world applications
+- 🤝 **Open to:** Learning collaborations, open-source contributions, and internship opportunities
+- 📚 **Mindset:** Learn continuously, build consistently, and improve with every project
 
 ## 🛠️ Tech Stack
 
