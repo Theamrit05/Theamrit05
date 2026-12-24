@@ -2,13 +2,15 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/Theamrit05/Theamrit05/main/assets/profile-banner.svg" alt="Amrit Sharma — Computer Science and Engineering" />
 
-<a href="https://www.linkedin.com/in/theamrit05/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:theamrit05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0891B2?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Theamrit05?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-24292F?style=flat-square&logo=github&logoColor=white" alt="Repositories"/></a>
+<img src="https://avatars.githubusercontent.com/u/159645297?v=4" width="112" alt="Amrit Sharma profile photo" />
 
-### Computer Science & Engineering Student | Java | DSA | Software Development
+<a href="https://github.com/Theamrit05"><img src="https://img.shields.io/badge/GitHub-Theamrit05-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/theamrit05/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:theamrit05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-*Learning by building. Improving through problem-solving.*
+### Computer Science & Engineering Student · Developer · AI Enthusiast
+
+*Learning continuously. Building practical solutions. Growing one project at a time.*
 
 </div>
 
@@ -16,29 +18,30 @@
 
 ## 👋 About Me
 
-I'm **Amrit Sharma**, a B.Tech Computer Science & Engineering student at **Ambalika Institute of Management and Technology (AKTU)**, based in Lucknow, India.
+Hey! I'm **Amrit Sharma**, a B.Tech Computer Science & Engineering student at **Ambalika Institute of Management and Technology**, affiliated with AKTU.
 
-I enjoy building practical software projects and exploring how automation, backend technologies, and AI integrations can solve real problems. My current focus is strengthening my programming fundamentals and becoming a better software developer.
+I enjoy turning ideas into useful software. I work on web applications, automation workflows, and AI-powered projects while strengthening my programming and problem-solving fundamentals.
 
-- 🎓 **Education:** B.Tech CSE (2025–2029)
+- 🎓 **Education:** B.Tech, Computer Science & Engineering · 2025–2029
+- 📍 **Based in:** India
 - 🌱 **Currently learning:** Java, Data Structures & Algorithms
-- 🔭 **Exploring:** Backend development, web technologies, AI-assisted automation
-- 🤝 **Open to:** Learning-focused collaborations and internship opportunities
+- 🔭 **Exploring:** Backend development, AI integration, automation, and web technologies
+- 🤝 **Interested in:** Open-source learning, meaningful collaborations, and internship opportunities
 
-## 🧰 Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,git,github,supabase,cloudflare&theme=dark&perline=6" alt="Technologies: Java, Python, C, C++, HTML, CSS, JavaScript, Git, GitHub, Supabase and Cloudflare"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,c,java,git,github,supabase,cloudflare&theme=dark&perline=5" alt="HTML, CSS, JavaScript, Python, C, Java, Git, GitHub, Supabase and Cloudflare"/>
 
 </div>
 
-| Category | Tools & Technologies |
+| Area | Technologies |
 | --- | --- |
-| Programming | Java, Python, C, C++ |
-| Web | HTML, CSS, JavaScript |
-| Developer Tools | Git, GitHub, GitHub Actions |
-| Platforms | Supabase, Cloudflare |
+| Programming | C, Java, Python |
+| Frontend | HTML, CSS, JavaScript |
+| Tools | Git, GitHub, GitHub Actions |
+| Platforms & Backend | Supabase, Cloudflare |
 
 ## 🚀 Featured Projects
 
@@ -48,71 +51,78 @@ I enjoy building practical software projects and exploring how automation, backe
 
 ### [LeetCode Java AI Agent](https://github.com/Theamrit05/leetcode-java-ai-agent)
 
-An automation-focused project for working with LeetCode Daily Challenges and AI-assisted Java solution drafting.
+A GitHub Actions automation workflow that selects unsolved LeetCode problems and uses Ollama Cloud to draft Java solutions, with optional submission and judge-feedback repair attempts.
 
-**Stack:** Java · GitHub Actions · Gemini API
+**Tech:** Java · GitHub Actions · Ollama Cloud
 
 </td>
 <td width="50%" valign="top">
 
-### [Zoya Backend](https://github.com/Theamrit05/zoya-backend)
+### [Zoya AI — Backend](https://github.com/Theamrit05/zoya-backend)
 
-Backend foundations for an AI assistant, with a focus on server-side development and AI integration.
+Backend project for **Zoya**, a personal AI assistant concept focused on conversational interaction and AI integration.
 
-**Focus:** Backend · AI integration
+**Focus:** Backend development · AI integration
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [To-do List](https://github.com/Theamrit05/todo-list)
+### [Wired ANC Studio](https://github.com/Theamrit05/WiredANCStudio)
 
-A task-management application project for practicing application development fundamentals.
+An Android Studio source project for a wired ANC prototype. The audio-processing implementation is experimental and has not been validated as effective active noise cancellation.
 
-**Focus:** JavaScript · Application fundamentals
+**Tech:** Android Studio · Android
 
 </td>
 <td width="50%" valign="top">
 
-### [OSI.IG](https://github.com/Theamrit05/osi.ig)
+### [To-do List](https://github.com/Theamrit05/todo-list)
 
-An Instagram OSINT tooling repository. Refer to its documentation for setup, features, and responsible-use guidance.
+A lightweight task-list project built as a practical exercise in web development fundamentals.
 
-**Focus:** CLI tooling · OSINT
+**Tech:** HTML · Web fundamentals
 
 </td>
 </tr>
 </table>
 
-## 📊 GitHub Statistics
+### Other Projects
+
+- **JPS Library Booking Website** — a library seat-booking platform concept with student booking and administrative management.
+- **Smart Attendance AI** — a face-recognition attendance system concept with cloud-backed attendance records.
+
+*Project repositories and demos will be linked here as they are published.*
+
+## 📊 GitHub Overview
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Theamrit05&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=0d1117&title_color=38bdf8&icon_color=a78bfa&text_color=e2e8f0" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Theamrit05&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Theamrit05&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Theamrit05&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages"/>
 
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Theamrit05&bg_color=0d1117&color=38bdf8&line=6366f1&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph"/>
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Theamrit05&bg_color=0d1117&color=58a6ff&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 
 </div>
 
-## 🎯 Current Goals
+## 🎯 Current Focus
 
-1. Strengthen Java fundamentals and solve DSA problems consistently.
-2. Build useful projects with clean code and clear documentation.
-3. Improve software quality through testing and iterative development.
-4. Explore backend systems and responsible AI integrations.
+- Strengthening Java, DSA, and core computer science concepts.
+- Building and documenting practical software projects.
+- Improving backend, database, and deployment skills.
+- Exploring responsible AI integrations and workflow automation.
 
-## 📫 Connect With Me
-
-- **GitHub:** [@Theamrit05](https://github.com/Theamrit05)
-- **LinkedIn:** [theamrit05](https://www.linkedin.com/in/theamrit05/)
-- **Email:** [theamrit05@gmail.com](mailto:theamrit05@gmail.com)
+## 🤝 Let's Connect
 
 <div align="center">
 
-*Learn continuously. Build thoughtfully. Improve every day.*
+<a href="https://github.com/Theamrit05">GitHub</a> ·
+<a href="https://www.linkedin.com/in/theamrit05/">LinkedIn</a> ·
+<a href="mailto:theamrit05@gmail.com">Email</a>
+
+<br/><br/>
+
+*“Build with curiosity. Learn with consistency. Create with purpose.”*
 
 </div>
