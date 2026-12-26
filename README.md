@@ -10,7 +10,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Theamrit05-181717?style=for-the-badge&logo=github)](https://github.com/Theamrit05)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theamrit05/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:theamrit05@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amritsharma5563@gmail.com)
 
 </div>
 
@@ -90,6 +90,6 @@ A lightweight task-management web application developed to practice front-end fu
 
 <div align="center">
 
-[GitHub](https://github.com/Theamrit05) · [LinkedIn](https://www.linkedin.com/in/theamrit05/) · [Email](mailto:theamrit05@gmail.com)
+[GitHub](https://github.com/Theamrit05) · [LinkedIn](https://www.linkedin.com/in/theamrit05/) · [Email](mailto:amritsharma5563@gmail.com)
 
 </div>
