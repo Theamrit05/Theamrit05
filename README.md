@@ -64,12 +64,11 @@ A lightweight task-management application built to practice web development fund
 
 **Technologies:** HTML, CSS, JavaScript
 
-## GitHub Activity
+## GitHub Overview
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Theamrit05&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Theamrit05&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages" />
+<img width="800" src="https://raw.githubusercontent.com/Theamrit05/Theamrit05/main/assets/github-overview.svg" alt="Amrit Sharma GitHub overview statistics" />
 
 </div>
 
