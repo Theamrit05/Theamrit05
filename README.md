@@ -16,12 +16,12 @@
 
 ## About
 
-Computer Science and Engineering undergraduate at Ambalika Institute of Management and Technology, Lucknow. I develop practical software projects and strengthen my foundations in Java, data structures and algorithms, web technologies, and automation.
+Computer Science and Engineering undergraduate at Ambalika Institute of Management and Technology, Lucknow, focused on building practical software and strengthening engineering fundamentals.
 
-- Building reliable, maintainable applications with Java and web technologies
-- Practicing data structures and algorithms for technical problem solving
-- Exploring responsible AI integrations and GitHub Actions workflows
-- Interested in software engineering, backend development, and internship opportunities
+- Developing projects with Java, Python, C, web technologies, and GitHub Actions
+- Strengthening Data Structures, Algorithms, and Object-Oriented Programming skills
+- Exploring AI integrations, automation workflows, and backend development
+- Seeking learning opportunities, internships, and collaborative software projects
 
 ## Technical Skills
 
