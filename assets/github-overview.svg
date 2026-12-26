@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-labelledby="title desc">
+  <title id="title">Amrit Sharma GitHub Profile Statistics</title>
+  <desc id="desc">Public repositories, followers, GitHub profile overview, and primary technologies.</desc>
+  <rect width="800" height="190" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <text x="34" y="42" fill="#58a6ff" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">Amrit Sharma · GitHub Overview</text>
+
+  <rect x="34" y="66" width="220" height="92" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="58" y="102" fill="#c9d1d9" font-family="Segoe UI,Arial,sans-serif" font-size="15">Public Repositories</text>
+  <text x="58" y="142" fill="#58a6ff" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700">7</text>
+
+  <rect x="290" y="66" width="220" height="92" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="314" y="102" fill="#c9d1d9" font-family="Segoe UI,Arial,sans-serif" font-size="15">Followers</text>
+  <text x="314" y="142" fill="#bc8cff" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700">0</text>
+
+  <rect x="546" y="66" width="220" height="92" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="570" y="102" fill="#c9d1d9" font-family="Segoe UI,Arial,sans-serif" font-size="15">Core Stack</text>
+  <text x="570" y="132" fill="#56d364" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">Java · Python · C</text>
+  <text x="570" y="150" fill="#56d364" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">HTML · JavaScript</text>
+</svg>
