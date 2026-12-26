@@ -35,29 +35,48 @@ Computer Science and Engineering undergraduate at Ambalika Institute of Manageme
 
 ## Featured Work
 
-### [LeetCode Java AI Agent](https://github.com/Theamrit05/leetcode-java-ai-agent)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Python-based GitHub Actions automation that selects LeetCode problems and uses Ollama Cloud to assist with Java solution generation.
+### <a href="https://github.com/Theamrit05/leetcode-java-ai-agent">LeetCode Java AI Agent</a>
 
-**Technologies:** Python, Java, GitHub Actions, Ollama Cloud
+GitHub Actions automation that identifies LeetCode problems and uses Ollama Cloud to assist with Java solution generation.
 
-### [Zoya AI Backend](https://github.com/Theamrit05/zoya-backend)
+**Python · Java · GitHub Actions · Ollama Cloud**
 
-Backend-oriented project exploring conversational AI and API integration concepts.
+</td>
+<td width="50%" valign="top">
 
-**Technologies:** Web development, Backend, AI integration
+### <a href="https://github.com/Theamrit05/zoya-backend">Zoya AI Backend</a>
 
-### [Wired ANC Studio](https://github.com/Theamrit05/WiredANCStudio)
+A backend concept exploring conversational AI, API integration, and personal-assistant workflows.
 
-Android Studio prototype exploring wired active-noise-cancellation concepts. The current implementation is experimental and not validated as effective ANC.
+**Python · Backend · AI Integration · APIs**
 
-**Technologies:** Android, Android Studio
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### [To-do List](https://github.com/Theamrit05/todo-list)
+### <a href="https://github.com/Theamrit05/WiredANCStudio">Wired ANC Studio</a>
 
-A lightweight task-management application built to practice web development fundamentals.
+An experimental Android Studio project for evaluating wired active-noise-cancellation concepts.
 
-**Technologies:** HTML, CSS, JavaScript
+**Android · Android Studio · Audio Processing**
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/Theamrit05/todo-list">To-do List</a>
+
+A lightweight task-management web application developed to practice front-end fundamentals.
+
+**HTML · CSS · JavaScript**
+
+</td>
+</tr>
+</table>
 
 ## GitHub Overview
 
