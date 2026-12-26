@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/Theamrit05/Theamrit05/main/assets/profile-banner.svg" alt="Amrit Sharma — Computer Science and Engineering" />
+<img width="100%" src="https://raw.githubusercontent.com/Theamrit05/Theamrit05/545198a26a1bcc0c3fe371bfa5a80f781362e484/assets/profile-banner.svg" alt="Amrit Sharma — Computer Science and Engineering" />
 
 <img src="https://avatars.githubusercontent.com/u/159645297?v=4" width="112" alt="Amrit Sharma profile photo" />
 
